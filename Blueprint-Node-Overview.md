@@ -1,4 +1,4 @@
-# Essential Grid Snapping Library Node Overview
+# Essential Grid Snapping Function Library
 The Unreal Engine **'Essential Grid Snapping Function Library'** plugin is an essential collection of Blueprint nodes and C++ functions designed to enhance grid-based development workflows in Unreal Engine. All grid snapping functions are efficient, intuitive, and work on both square and hexagonal axis-aligned grids.
 ## Snap Float To Grid
 Target is Grid Snapping Blueprint Library.
