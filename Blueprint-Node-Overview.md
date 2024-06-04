@@ -76,3 +76,20 @@ Snaps a given vector to an axis-aligned hex grid with a specified hex size and a
 * `float` **Hex Radius** — The distance between the center of the hexagon and any of its vertices. Also equal to the length of any of its side(s).
 * `float` **Hex Height** — The height of the hexagon.
 * `EHexOrientation` Hex Orientation — The orientation of the hexagon (horizontal/point-topped or vertical/flat-topped).
+
+## Is Point In Hex ##
+Target is Grid Snapping Blueprint Library
+
+Determines whether a given point is inside a hexagon with the specified origin, radius, and height. If the height is 0, the hexagon will be considered to have infinite Z bounds.
+
+![Screenshot 2024-06-04 010456](https://github.com/Akinero/UE-Essential-Grid-Snapping-Function-Library/assets/47267238/b1f419b5-ad80-42bf-b810-c1a3b2169069)
+
+#### Inputs
+* `Vector` **Point** — The point to check.
+* `Vector` **Hex Origin** — The origin (center) of the hexagon.
+* `float` **Hex Radius** — The distance between the center of the hexagon and any of its vertices. Also equal to the length of any of its side(s).
+* `float` **Hex Height** — The height of the hexagon.
+* `EHexOrientation` Hex Orientation — The orientation of the hexagon (horizontal/point-topped or vertical/flat-topped).
+
+#### Outputs
+* `bool` **Return Value** — True if the point is inside the hexagon.
