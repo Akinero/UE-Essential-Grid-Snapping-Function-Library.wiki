@@ -1,2 +1,2 @@
 # Welcome to the 'Essential Grid Snapping Function Library' wiki!
-This is the official documentation wiki for the **Essential Grid Snapping Function Library (BP & C++)** Unreal Engine plugin. It includes an overview of included Blueprint Nodes and C++ functions.
+This is the official documentation wiki for the **Essential Grid Snapping Function Library (BP & C++)** Unreal Engine plugin. It includes an overview of included [Blueprint nodes](https://github.com/Akinero/UE-Essential-Grid-Snapping-Function-Library/wiki/Blueprint-Node-Overview) and C++ functions.
