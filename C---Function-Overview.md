@@ -1,4 +1,7 @@
 # FGridSnapUtils Documentation
+To access the C++ functions in your project you must add the GridSnappingFunctionLibrary module name to your projects public or private dependency module list in the Build.cs file. Then include "SupercriticalUtils/GridSnapUtils.h" in the relevant header file(s).
+
+This assumes that you have the **Essential Grid Snapping Function Library** plugin already installed correctly for your Unreal Engine version.
 ## SnapToGrid (double, float, float)
 This function takes a floating-point value and snaps it to a grid with the specified cell size and grid offset. If `GridSize` is approximately 0, the `Value` is returned as is.
 #### Declaration
